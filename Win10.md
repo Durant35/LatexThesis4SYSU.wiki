@@ -6,3 +6,5 @@
 ```sh
 updmap
 ```
+
+- [ ] `pdfLatex` rendering
