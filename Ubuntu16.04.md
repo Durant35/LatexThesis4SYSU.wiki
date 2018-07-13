@@ -2,9 +2,9 @@
 + Refer: [给Ubuntu添加Windows及Mac字体](https://www.biaodianfu.com/ubuntu-install-windows-and-mac-fonts.html)
    ```bash
    # install.sh
-   sudo mkdir /usr/share/fonts/texfonts/
-   sudo cp *.otf /usr/share/fonts/texfonts/
-   cd /usr/share/fonts/texfonts/
+   sudo mkdir /usr/share/fonts/winfonts/
+   sudo cp *.otf /usr/share/fonts/winfonts/
+   cd /usr/share/fonts/winfonts/
    sudo mkfontscale
    sudo mkfontdir
    sudo fc-cache -fv
