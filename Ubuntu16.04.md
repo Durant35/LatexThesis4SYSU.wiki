@@ -5,6 +5,7 @@
    sudo mkdir /usr/share/fonts/winfonts/
    # copy all fonts in zip file
    sudo cp *.ttf /usr/share/fonts/winfonts/
+   sudo cp *.ttc /usr/share/fonts/winfonts/
    cd /usr/share/fonts/winfonts/
    sudo mkfontscale
    sudo mkfontdir
